@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Superlocal — YC Summer 2026 Pitch Deck</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SLIDE CONTAINER -->
+  <div class="deck" id="deck">
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 1 — TITLE
+    ───────────────────────────────────────────────── -->
+    <section class="slide brand-slide" id="slide-1">
+      <div class="slide-inner">
+        <div class="slide-topbar">
+          <span class="wordmark">SUPERLOCAL</span>
+          <span class="pill pill-ghost">YC Summer 2026</span>
+        </div>
+
+        <div class="title-center">
+          <h1 class="hero-headline">"The operating system for India's local businesses."</h1>
+          <p class="hero-sub">Helping 67 million MSMEs run smarter — starting with the services students use every day.</p>
+          <div class="title-divider"></div>
+          <div class="founders-line">
+            <span>Ismail Patel &amp; Gauri Kale</span>
+            <span class="founders-sep">|</span>
+            <span>Pune, India</span>
+          </div>
+        </div>
+
+        <div class="slide-footer-url">superlocalind.vercel.app</div>
+
+        <div class="keyboard-hint" id="keyboard-hint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h4M14 8h4M6 12h4M14 12h4M8 16h8"/></svg>
+          &rarr; to advance &nbsp;&middot;&nbsp; &larr; to go back
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 2 — THE PROBLEM
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-2">
+      <div class="slide-inner">
+        <div class="slide-label">THE PROBLEM</div>
+        <h2 class="slide-title">67 million businesses. All running on WhatsApp and notebooks.</h2>
+
+        <div class="grid-2x2">
+          <div class="card pain-card">
+            <div class="pain-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="13" y2="13"/></svg>
+            </div>
+            <div class="pain-title">Missed orders</div>
+            <p class="pain-desc">Tracking 50+ daily orders across WhatsApp chats, voice notes, and calls. Orders slip through every single day.</p>
+          </div>
+
+          <div class="card pain-card">
+            <div class="pain-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l2 2"/><text x="8" y="16" font-size="10" fill="var(--brand)" stroke="none" font-weight="700">₹</text></svg>
+            </div>
+            <div class="pain-title">Unpaid invoices</div>
+            <p class="pain-desc">No system to track who paid, who hasn't. Small businesses lose 15-25% of revenue to forgotten payments.</p>
+          </div>
+
+          <div class="card pain-card">
+            <div class="pain-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/><line x1="18" y1="6" x2="22" y2="10"/><line x1="22" y1="6" x2="18" y2="10"/></svg>
+            </div>
+            <div class="pain-title">No customer data</div>
+            <p class="pain-desc">Every customer interaction lives in someone's head or a WhatsApp chat. Zero retention. Zero re-marketing.</p>
+          </div>
+
+          <div class="card pain-card">
+            <div class="pain-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div class="pain-title">Can't step away</div>
+            <p class="pain-desc">The business only runs when the owner is present. No delegation. No visibility when away. Zero scalability.</p>
+          </div>
+        </div>
+
+        <div class="bottom-quote">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--brand)" stroke="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+          Every MSME we spoke to had the same four problems. Word for word.
+          <span class="quote-attr"> — After 100+ field interviews</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 3 — THE SOLUTION
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-3">
+      <div class="slide-inner">
+        <div class="slide-label">THE SOLUTION</div>
+        <h2 class="slide-title">A complete operations layer — set up in 5 minutes.</h2>
+
+        <div class="three-cols">
+          <div class="card solution-col">
+            <div class="solution-num">1</div>
+            <div class="solution-heading">Public shop link</div>
+            <p class="solution-desc">Every business gets a URL they share on WhatsApp. Customers book themselves. Orders come in structured.</p>
+          </div>
+          <div class="card solution-col">
+            <div class="solution-num">2</div>
+            <div class="solution-heading">Daily operations dashboard</div>
+            <p class="solution-desc">Today's orders. Pending deliveries. Payments due. All in one screen — every morning.</p>
+          </div>
+          <div class="card solution-col">
+            <div class="solution-num">3</div>
+            <div class="solution-heading">Customer ownership</div>
+            <p class="solution-desc">Every customer, every order, every payment — owned by the business, not a marketplace. Permanent records, WhatsApp receipts.</p>
+          </div>
+        </div>
+
+        <div class="callout-card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          Unlike Urban Company or JustDial, providers keep their customer relationships. We're the system of record, not the middleman.
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 4 — THE PRODUCT
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-4">
+      <div class="slide-inner">
+        <div class="slide-label">THE PRODUCT</div>
+        <h2 class="slide-title">10 verticals. One platform.</h2>
+
+        <div class="product-layout">
+          <div class="product-left">
+            <div class="vertical-pills-grid">
+              <span class="vpill">Tiffin / Mess</span>
+              <span class="vpill">Laundry</span>
+              <span class="vpill">Tutor</span>
+              <span class="vpill">PG / Accommodation</span>
+              <span class="vpill">Clinic</span>
+              <span class="vpill">Sports Turf</span>
+              <span class="vpill">Gym</span>
+              <span class="vpill">Retail</span>
+              <span class="vpill">Rentals</span>
+              <span class="vpill">Services</span>
+            </div>
+            <p class="product-note">Every business type gets a domain-specific view — tiffin has daily delivery tracking, clinic has slot booking, retail has a POS.</p>
+          </div>
+
+          <div class="product-right">
+            <div class="phone-frame">
+              <div class="phone-notch">
+                <span class="phone-time">9:41</span>
+                <div class="phone-icons">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M1 6l5.5 5.5L12 6l5.5 5.5L23 6"/></svg>
+                </div>
+              </div>
+              <div class="phone-header-brand">
+                <div class="phone-biz-name">Rama's Tiffin</div>
+                <div class="phone-stats-row">
+                  <div class="phone-stat">
+                    <div class="phone-stat-val">&#8377;4,200</div>
+                    <div class="phone-stat-lbl">pending</div>
+                  </div>
+                  <div class="phone-stat">
+                    <div class="phone-stat-val">18</div>
+                    <div class="phone-stat-lbl">orders</div>
+                  </div>
+                  <div class="phone-stat">
+                    <div class="phone-stat-val">4</div>
+                    <div class="phone-stat-lbl">pending</div>
+                  </div>
+                </div>
+              </div>
+              <div class="phone-body">
+                <div class="phone-nudge">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                  3 new bookings
+                </div>
+                <div class="phone-btn-row">
+                  <button class="phone-btn-yellow">Add Order</button>
+                  <button class="phone-btn-outline">Payments</button>
+                </div>
+                <div class="phone-link-card">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                  /s/ramas-tiffin
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 5 — MARKET SIZE
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-5">
+      <div class="slide-inner">
+        <div class="slide-label">MARKET SIZE</div>
+        <h2 class="slide-title">India's MSME sector is one of the largest untapped SaaS markets in the world.</h2>
+
+        <div class="market-layout">
+          <div class="market-cards">
+            <div class="card market-card market-tam">
+              <div class="market-badge">TAM</div>
+              <div class="market-num">$28B+</div>
+              <div class="market-desc-title">Total Addressable Market</div>
+              <p class="market-desc">67M MSMEs in India x $35/year avg SaaS spend. The entire Indian MSME software market.</p>
+            </div>
+            <div class="card market-card market-sam">
+              <div class="market-badge">SAM</div>
+              <div class="market-num">$3.2B</div>
+              <div class="market-desc-title">Serviceable Addressable Market</div>
+              <p class="market-desc">9M service-category MSMEs in urban India — tiffin, laundry, tutors, clinics, salons, retail. Businesses with repeat customers and operational complexity.</p>
+            </div>
+            <div class="card market-card market-som">
+              <div class="market-badge">SOM (3yr)</div>
+              <div class="market-num">$120M</div>
+              <div class="market-desc-title">Serviceable Obtainable Market</div>
+              <p class="market-desc">300,000 businesses x $400/year average revenue per business. Top 10 cities, student-adjacent service providers.</p>
+            </div>
+          </div>
+
+          <div class="market-right-note">
+            <div class="card market-note-card">
+              <div class="market-note-stat">
+                <span class="market-note-num">1.3M</span>
+                <span class="market-note-lbl">new MSMEs added in India per year</span>
+              </div>
+              <div class="market-note-stat">
+                <span class="market-note-num">500M</span>
+                <span class="market-note-lbl">WhatsApp active users in India</span>
+              </div>
+              <div class="market-note-stat">
+                <span class="market-note-num">$2T</span>
+                <span class="market-note-lbl">UPI processes per year</span>
+              </div>
+              <p class="market-note-text">The infrastructure is already there — we are the operations layer on top.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 6 — BUSINESS MODEL
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-6">
+      <div class="slide-inner">
+        <div class="slide-label">BUSINESS MODEL</div>
+        <h2 class="slide-title">SaaS subscription + transaction revenue.</h2>
+
+        <div class="pricing-row">
+          <div class="card pricing-card">
+            <div class="pricing-tier-label">Free</div>
+            <div class="pricing-price">&#8377;0 <span class="pricing-period">/ month</span></div>
+            <ul class="pricing-features">
+              <li>Basic order tracking</li>
+              <li>1 public shop link</li>
+              <li>WhatsApp booking notifications</li>
+              <li>Up to 50 orders/month</li>
+            </ul>
+          </div>
+
+          <div class="card pricing-card pricing-popular">
+            <div class="pricing-popular-badge">Most popular</div>
+            <div class="pricing-tier-label">Pro</div>
+            <div class="pricing-price">&#8377;999 <span class="pricing-period">/ month</span></div>
+            <ul class="pricing-features">
+              <li>Unlimited orders</li>
+              <li>Full customer database</li>
+              <li>Payment tracking + receipts</li>
+              <li>QR poster generator</li>
+              <li>Today view + reports</li>
+            </ul>
+          </div>
+
+          <div class="card pricing-card">
+            <div class="pricing-tier-label">Scale</div>
+            <div class="pricing-price">&#8377;1,999 <span class="pricing-period">/ month</span></div>
+            <ul class="pricing-features">
+              <li>Everything in Pro</li>
+              <li>Multi-staff access</li>
+              <li>Analytics + demand trends</li>
+              <li>Priority support</li>
+              <li>API access</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="biz-model-extra">
+          <div class="biz-extra-item">
+            <span class="biz-extra-label">Transaction fee:</span>
+            <span class="biz-extra-desc">0.5% on digital payments processed through the platform. Long-term, this becomes the dominant revenue stream as payment volume scales.</span>
+          </div>
+          <div class="biz-extra-item">
+            <span class="biz-extra-label">Future:</span>
+            <span class="biz-extra-desc">Demand aggregation, business credit / financing, bulk procurement.</span>
+          </div>
+        </div>
+
+        <div class="unit-econ-card card">
+          Target: &#8377;1,200 avg MRR per business &nbsp;&middot;&nbsp; CAC &lt; &#8377;3,000 &nbsp;&middot;&nbsp; Payback &lt; 3 months &nbsp;&middot;&nbsp; LTV:CAC target &gt; 10x
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 7 — TRACTION
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-7">
+      <div class="slide-inner">
+        <div class="slide-label">TRACTION</div>
+        <h2 class="slide-title">3 weeks in. Already with paying users.</h2>
+
+        <div class="stat-row">
+          <div class="card stat-card">
+            <div class="stat-num">100+</div>
+            <div class="stat-lbl">Field interviews conducted</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num">3</div>
+            <div class="stat-lbl">Businesses actively onboarded</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num">10+</div>
+            <div class="stat-lbl">Verbal pilot commitments</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-num">1</div>
+            <div class="stat-lbl">Paying customer</div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-week">Week 1</div>
+              <div class="timeline-desc">100+ interviews. Identified 4 universal pain points across tiffin, laundry, tutor, retail.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-week">Week 2</div>
+              <div class="timeline-desc">Built MVP: order + payment tracking. First 3 businesses onboarded.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-week">Week 3</div>
+              <div class="timeline-desc">Added bookings, customer profiles, receipts, public shop links. 10+ businesses queued to join.</div>
+            </div>
+          </div>
+          <div class="timeline-item timeline-target">
+            <div class="timeline-dot timeline-dot-accent"></div>
+            <div class="timeline-content">
+              <div class="timeline-week">Before May 30</div>
+              <div class="timeline-desc">Target: 10 providers live. 10 consumers actively booking.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card foundation-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Built on top of 2+ years of direct MSME work: Ismail worked hands-on with 550+ MSMEs at MCCIA. Gauri trained 1,200+ businesses in AI workflows. We didn't cold-call our first users — they already knew us.
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 8 — COMPETITION
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-8">
+      <div class="slide-inner">
+        <div class="slide-label">COMPETITION</div>
+        <h2 class="slide-title">We're not a marketplace. We're the infrastructure.</h2>
+
+        <div class="comp-table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th class="comp-us">Superlocal</th>
+                <th>Urban Company</th>
+                <th>WhatsApp Biz</th>
+                <th>Vyapar / Zoho</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="comp-row-label">Owns ops data?</td>
+                <td class="comp-us"><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span></td>
+                <td><span class="comp-partial">Partial</span></td>
+              </tr>
+              <tr>
+                <td class="comp-row-label">Provider keeps customers?</td>
+                <td class="comp-us"><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span></td>
+                <td><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span></td>
+                <td><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span></td>
+              </tr>
+              <tr>
+                <td class="comp-row-label">Domain-specific flows?</td>
+                <td class="comp-us"><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span> <span class="comp-note">10 verticals</span></td>
+                <td><span class="comp-partial">Narrow</span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span> <span class="comp-note">generic</span></td>
+              </tr>
+              <tr>
+                <td class="comp-row-label">Setup time</td>
+                <td class="comp-us comp-text-good">5 min</td>
+                <td class="comp-text-bad">Days / vetting</td>
+                <td class="comp-text-neutral">N/A</td>
+                <td class="comp-text-bad">Hours–days</td>
+              </tr>
+              <tr>
+                <td class="comp-row-label">For micro-businesses?</td>
+                <td class="comp-us"><span class="comp-check">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span> <span class="comp-note">built for it</span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span> <span class="comp-note">premium only</span></td>
+                <td><span class="comp-partial">Unstructured</span></td>
+                <td><span class="comp-cross">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </span> <span class="comp-note">too complex</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-card callout-accent">
+          <strong>The Shopify analogy:</strong> Urban Company extracts 20-30% commission and owns the customer relationship. Providers are gig workers. We give providers the tools to own their own business — like Shopify did for e-commerce vs Amazon. We are to local services what Shopify is to online retail.
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 9 — GO TO MARKET
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-9">
+      <div class="slide-inner">
+        <div class="slide-label">GO-TO-MARKET</div>
+        <h2 class="slide-title">Students first. Cities second. India third.</h2>
+
+        <div class="gtm-phases">
+          <div class="card gtm-phase">
+            <div class="gtm-phase-num">Phase 1</div>
+            <div class="gtm-phase-title">The Student Wedge</div>
+            <div class="gtm-phase-sub">Now</div>
+            <p class="gtm-phase-desc">Students moving to new cities need tiffin, laundry, a tutor, and a PG — all at once. They're tech-comfortable and share links naturally.</p>
+            <div class="gtm-channel">
+              <strong>Channel:</strong> MCCIA network (550+ MSMEs), college hostels, PG notice boards
+            </div>
+            <div class="gtm-target">
+              <strong>Target:</strong> Pune &rarr; 100 businesses in 90 days
+            </div>
+          </div>
+
+          <div class="gtm-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+
+          <div class="card gtm-phase">
+            <div class="gtm-phase-num">Phase 2</div>
+            <div class="gtm-phase-title">City Clusters</div>
+            <div class="gtm-phase-sub">6–12 months</div>
+            <p class="gtm-phase-desc">Expand within Pune across all 10 verticals. Add Mumbai, Hyderabad, Bangalore.</p>
+            <div class="gtm-channel">
+              <strong>Channel:</strong> WhatsApp network effects (every business link shared = organic growth), field sales
+            </div>
+            <div class="gtm-target">
+              <strong>Target:</strong> 3 cities, 5,000 businesses
+            </div>
+          </div>
+
+          <div class="gtm-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+
+          <div class="card gtm-phase">
+            <div class="gtm-phase-num">Phase 3</div>
+            <div class="gtm-phase-title">Platform Layer</div>
+            <div class="gtm-phase-sub">12–24 months</div>
+            <p class="gtm-phase-desc">Consumer-side discovery: "Find services near me" layer built on top of operations data. Reputation, reviews, and demand aggregation. Superlocal becomes both the OS and the marketplace.</p>
+            <div class="gtm-channel">
+              <strong>Channel:</strong> Demand aggregation, brand, enterprise
+            </div>
+            <div class="gtm-target">
+              <strong>Target:</strong> 50,000 businesses, $1M ARR
+            </div>
+          </div>
+        </div>
+
+        <div class="card foundation-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Ismail's direct relationships with 550+ MSMEs through MCCIA give us zero-CAC initial distribution that most B2B SaaS companies spend years building.
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 10 — TEAM
+    ───────────────────────────────────────────────── -->
+    <section class="slide content-slide" id="slide-10">
+      <div class="slide-inner">
+        <div class="slide-label">THE TEAM</div>
+        <h2 class="slide-title">Domain expertise built inside the problem.</h2>
+
+        <div class="team-row">
+          <div class="card founder-card">
+            <div class="founder-avatar founder-avatar-a">IP</div>
+            <div class="founder-name">Ismail Patel</div>
+            <div class="founder-role-badge">CEO &middot; Technical &middot; Product</div>
+            <div class="founder-meta">Age: 22 &nbsp;&middot;&nbsp; Equity: 65%</div>
+            <ul class="founder-creds">
+              <li>Built and operated India's first free AI studio for MSMEs at MCCIA — 550+ businesses, 750+ sessions</li>
+              <li>Hands-on automation deployments saving businesses 100–300+ hours annually</li>
+              <li>Full-stack engineering: Next.js, Supabase, Vercel — entire Superlocal product built by Ismail</li>
+              <li>Graspp (2022) &middot; Auradigital.in (2022) — serial builder</li>
+              <li>B.Tech Computer Engineering, Vishwakarma University</li>
+            </ul>
+            <div class="founder-quote">"I spent 2 years inside the pain. I knew what to build before I wrote the first line of code."</div>
+          </div>
+
+          <div class="card founder-card">
+            <div class="founder-avatar founder-avatar-b">GK</div>
+            <div class="founder-name">Gauri Kale</div>
+            <div class="founder-role-badge">GTM &middot; Strategy &middot; Product</div>
+            <div class="founder-meta">Age: 25 &nbsp;&middot;&nbsp; Equity: 35%</div>
+            <ul class="founder-creds">
+              <li>Trained 1,200+ business owners and professionals in AI — including people with 30–40 years of experience</li>
+              <li>Rolled out AI workflow solutions across 1,000+ MSMEs at MCCIA — 50% productivity improvement measured</li>
+              <li>Designed and deployed a paperless approval system adopted by 300+ member community (30% MoM growth)</li>
+              <li>Led &#8364;55K+ resource deployment initiative at MCCIA</li>
+              <li>Community Program Manager, MCCIA Maharashtra</li>
+            </ul>
+            <div class="founder-quote">"I know why small businesses resist new tools. I know what it takes for adoption to actually stick."</div>
+          </div>
+        </div>
+
+        <div class="card team-together-note">
+          <strong>1+ year working together at MCCIA.</strong> Built India's first free AI studio for MSMEs together. We've solved adoption problems for small businesses — now we're building the product they actually need.
+          <br /><br />
+          All technical work is founder-led. AI-assisted development (Claude Code) lets us move at team-of-10 velocity with a team of 2.
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 11 — THE ASK
+    ───────────────────────────────────────────────── -->
+    <section class="slide brand-slide" id="slide-11">
+      <div class="slide-inner">
+        <div class="slide-label slide-label-white">THE ASK</div>
+        <h2 class="slide-title slide-title-white">We're asking YC to help us move fast.</h2>
+
+        <div class="ask-layout">
+          <div class="ask-card">
+            <div class="ask-card-title">What we want from YC</div>
+            <ul class="ask-list">
+              <li>$500K to reach 1,000 businesses in 3 cities in 12 months</li>
+              <li>YC network for distribution, hiring, and enterprise partnerships</li>
+              <li>San Francisco presence for product velocity and fundraising</li>
+              <li>Access to YC SaaS playbooks — we're building infrastructure, not just features</li>
+            </ul>
+          </div>
+
+          <div class="ask-card">
+            <div class="ask-card-title">What we'll do with it</div>
+            <ul class="ask-list">
+              <li>Field sales team in Pune + 2 more cities — &#8377;60L</li>
+              <li>Engineering: 2 full-stack hires for mobile app + AI features — &#8377;80L</li>
+              <li>Customer success: onboarding and retention — &#8377;40L</li>
+              <li>Infrastructure, ops, runway — remainder</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ask-demo-day">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          By Demo Day: 1,000 businesses &nbsp;&middot;&nbsp; $100K ARR &nbsp;&middot;&nbsp; 3 cities &nbsp;&middot;&nbsp; Consumer booking layer live
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 12 — CLOSE
+    ───────────────────────────────────────────────── -->
+    <section class="slide brand-slide" id="slide-12">
+      <div class="slide-inner slide-inner-center">
+        <div class="close-big">"The operating system for India's local businesses."</div>
+        <div class="close-med">67M businesses. WhatsApp and notebooks. We're fixing that.</div>
+
+        <div class="close-ctas">
+          <a href="https://superlocalind.vercel.app" target="_blank" rel="noopener" class="cta-white">Try the product &rarr;</a>
+          <a href="mailto:ismailpatel3290@gmail.com" class="cta-ghost">Contact us</a>
+        </div>
+
+        <div class="close-founders">
+          <span>Ismail Patel — CEO</span>
+          <span class="close-sep">|</span>
+          <span>Gauri Kale — GTM</span>
+        </div>
+        <div class="close-location">Pune, India &nbsp;&middot;&nbsp; YC Summer 2026</div>
+
+        <div class="close-gap-link">
+          <button class="gap-link-btn" onclick="goToSlide(13)">Application notes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────
+         SLIDE 13 — APPLICATION GAPS (hidden/internal)
+    ───────────────────────────────────────────────── -->
+    <section class="slide gap-slide" id="slide-13">
+      <div class="slide-inner gap-slide-inner">
+        <div class="gap-header">
+          <div class="gap-badge">YC APPLICATION — GAPS TO FILL</div>
+          <p class="gap-subtitle">Internal reference. Not for presentation.</p>
+        </div>
+
+        <div class="gap-grid">
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">1. "Why did you pick this idea?" — CRITICAL</span>
+            </div>
+            <div class="gap-copybox" data-copy-id="copy1">
+              <div class="gap-copybox-text" id="copy1-text">I spent 2+ years working directly with 550+ MSMEs at MCCIA — Gauri worked with 1,000+ more. Every single business had the same four problems: missed orders, unpaid invoices, no customer records, owner dependency. We didn't find this problem from the outside. We were inside it, building temporary fixes for hundreds of businesses, watching the same chaos repeat. The question was never 'is there a problem?' — it was 'why hasn't this been built properly?' The answer: most SaaS is built for corporate SMBs, not Indian micro-businesses. No one had built for how they actually work — WhatsApp, verbal agreements, cash. We have the domain knowledge to build it right.</div>
+              <button class="copy-btn" onclick="copyText('copy1-text', this)">Copy</button>
+            </div>
+          </div>
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">2. "Who are your competitors?" — CRITICAL</span>
+            </div>
+            <div class="gap-copybox" data-copy-id="copy2">
+              <div class="gap-copybox-text" id="copy2-text">Urban Company: marketplace model. Takes 20-30% commission, owns the customer relationship. Providers become gig workers. We're the opposite — providers own their customers. Vyapar/Zoho Books: accounting/inventory tools, not designed for operations. Too complex for micro-businesses. WhatsApp Business: unstructured. No bookings, no payment tracking, no customer database. JustDial/Sulekha: discovery only. No operational layer. The key insight: every competitor either extracts value from providers (marketplaces) or ignores how they actually work (complex SaaS). We meet businesses where they are — WhatsApp-native, UPI-first, minimal setup — and give them the system they need.</div>
+              <button class="copy-btn" onclick="copyText('copy2-text', this)">Copy</button>
+            </div>
+          </div>
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">3. "How do you make money?" — CRITICAL</span>
+            </div>
+            <div class="gap-copybox" data-copy-id="copy3">
+              <div class="gap-copybox-text" id="copy3-text">SaaS subscription: &#8377;999/month Pro, &#8377;1,999/month Scale. Free tier for initial adoption. Transaction revenue: 0.5% on digital payments processed through the platform. At 1,000 businesses on Pro, that's &#8377;10L/month ARR from subscriptions alone. Long-term: demand aggregation (consumer-facing discovery layer), business credit/BNPL products, bulk procurement. The operations data we collect makes us the best credit underwriter for small businesses — a path to fintech.</div>
+              <button class="copy-btn" onclick="copyText('copy3-text', this)">Copy</button>
+            </div>
+          </div>
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">4. Ismail's "hacked a system" story</span>
+            </div>
+            <div class="gap-copybox" data-copy-id="copy4">
+              <div class="gap-copybox-text" id="copy4-text">When I was running MCCIA's AI Studio, I had to get 550+ small business owners — most of them 40-60 years old, deeply skeptical of technology — to adopt AI tools in 30-60 minute workshop sessions. The 'system' I hacked was the psychology of adoption resistance. I realized that business owners would reject any tool if I showed it as 'technology.' So I reframed every session: I'd open with their biggest pain (usually collections or order tracking), demo the AI solving that specific pain in under 2 minutes, then hand them the keyboard. Never taught theory. Always started with their pain. Adoption rate went from ~15% in standard sessions to 70%+ in my format. I used this same insight to design Superlocal's onboarding — 5 minutes to your first order, no training required.</div>
+              <button class="copy-btn" onclick="copyText('copy4-text', this)">Copy</button>
+            </div>
+          </div>
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">5. Things Ismail has built</span>
+            </div>
+            <div class="gap-copybox" data-copy-id="copy5">
+              <div class="gap-copybox-text" id="copy5-text">Superlocal (superlocalind.vercel.app) — full-stack Next.js/Supabase platform, 10 business verticals, built solo in ~3 weeks. Graspp — startup founded Dec 2022. Auradigital.in — co-founded Feb 2022. Multiple automation systems at MCCIA: AI-assisted workflow tools deployed to 550+ businesses, saving 100-300+ hours each. Tools built with: Next.js, Supabase, Vercel, Python, n8n, Make.com, OpenAI/Anthropic APIs.</div>
+              <button class="copy-btn" onclick="copyText('copy5-text', this)">Copy</button>
+            </div>
+          </div>
+
+          <div class="gap-item gap-missing">
+            <div class="gap-item-header">
+              <span class="gap-status-icon gap-missing-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </span>
+              <span class="gap-item-title">6. No Founder Video / Demo Video</span>
+            </div>
+            <div class="gap-copybox gap-note-box" data-copy-id="copy6">
+              <div class="gap-copybox-text" id="copy6-text">YC strongly recommends founder videos. A 1-2 min founder video significantly improves response rates. Record: who you are, what you're building, why you're the ones to do it. For demo video: screen record the provider flow (signup to first order) and the consumer flow (QR scan to booking confirmation). Both under 3 minutes.</div>
+              <button class="copy-btn" onclick="copyText('copy6-text', this)">Copy</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="gap-back">
+          <button class="gap-back-btn" onclick="goToSlide(12)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            Back to deck
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /deck -->
+
+  <!-- ─── NAVIGATION CONTROLS ─── -->
+  <button class="nav-btn nav-prev" id="nav-prev" aria-label="Previous slide">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+  </button>
+  <button class="nav-btn nav-next" id="nav-next" aria-label="Next slide">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+  </button>
+
+  <!-- ─── SLIDE COUNTER ─── -->
+  <div class="slide-counter" id="slide-counter">1 / 12</div>
+
+  <!-- ─── PROGRESS DOTS ─── -->
+  <div class="progress-dots" id="progress-dots"></div>
+
+  <!-- ─── OVERVIEW OVERLAY ─── -->
+  <div class="overview-overlay" id="overview-overlay">
+    <div class="overview-header">
+      <span class="overview-title">Slide Overview</span>
+      <button class="overview-close" onclick="toggleOverview()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
